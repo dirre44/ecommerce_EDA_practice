@@ -1,0 +1,10 @@
+# Archivo específico que mencionaste
+ecommerce_viejo.ipynb
+
+# Recomendaciones extra para Data Science:
+.ipynb_checkpoints/
+__pycache__/
+*.log
+.env
+# Si el dataset original es muy pesado para GitHub (limite 100mb)
+data.csv
